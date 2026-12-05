@@ -1,13 +1,19 @@
-Yuva: avisos de terceros
-Generado el 2026-11-21 a partir de las dependencias de producción (215 paquetes).
+YuvaX: avisos de terceros
+Generado el 2026-12-05 a partir de las dependencias de producción (216 paquetes).
 
-Yuva usa software de código abierto de terceros. Sus licencias y avisos de copyright están abajo,
+YuvaX usa software de código abierto de terceros. Sus licencias y avisos de copyright están abajo,
 completos. Notas sobre licencias con condiciones de código fuente:
 - BlockNote (@blocknote/*, MPL-2.0) y elkjs (EPL-2.0) se usan sin modificar. Su código fuente está
   en https://github.com/TypeCellOS/BlockNote y https://github.com/kieler/elkjs.
 - DOMPurify se usa bajo la licencia Apache-2.0 (es doble: MPL-2.0 o Apache-2.0).
 - Las fuentes Hanken Grotesk, Bricolage Grotesque, Literata y JetBrains Mono son SIL Open Font
   License 1.1: se pueden usar dentro de programas, pero no venderse por separado.
+- Banderas: la fuente «Twemoji Country Flags» (paquete country-flag-emoji-polyfill, código bajo MIT) es un
+  subconjunto de Twemoji Mozilla que solo trae las banderas de país y las de Inglaterra, Escocia y Gales,
+  que Windows no incluye. El arte de las banderas es de Twemoji, © Twitter, Inc. y colaboradores, con
+  licencia Creative Commons Attribution 4.0 (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/);
+  https://github.com/twitter/twemoji. YuvaX la usa sin cambios, solo para dibujar esos caracteres. Su texto
+  de licencia, abajo, en el apartado de country-flag-emoji-polyfill.
 
 Datos y servicios en línea (solo si la función está encendida; se apagan en Ajustes › Privacidad):
 - Mapas: © colaboradores de OpenStreetMap, datos con licencia ODbL
@@ -4699,6 +4705,67 @@ SOFTWARE.
 
 ==============================================================================
 
+country-flag-emoji-polyfill@0.1.10
+Licencia: MIT
+Código fuente: https://github.com/talkjs/country-flag-emoji-polyfill
+
+## License for the Code (MIT)
+
+Copyright (c) 2022 TalkJS
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+## License for the Visual Design
+
+The Emoji art in the "Twemoji Country Flags" font comes from [Twemoji](https://twitter.github.io/twemoji),
+and is used and redistributed under the CC-BY-4.0 [license terms](https://github.com/twitter/twemoji#license)
+offered by the Twemoji project.
+
+### Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/legalcode
+or for the human readable summary: https://creativecommons.org/licenses/by/4.0/
+
+
+#### You are free to:
+**Share** — copy and redistribute the material in any medium or format
+
+**Adapt** — remix, transform, and build upon the material for any purpose, even commercially.
+
+The licensor cannot revoke these freedoms as long as you follow the license terms.
+
+
+#### Under the following terms:    
+**Attribution** — You must give appropriate credit, provide a link to the license,
+and indicate if changes were made.
+You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.
+
+**No additional restrictions** — You may not apply legal terms or **technological measures**
+that legally restrict others from doing anything the license permits.
+
+#### Notices:
+You do not have to comply with the license for elements of the material in the public domain
+or where your use is permitted by an applicable exception or limitation. No warranties are given.
+The license may not give you all of the permissions necessary for your intended use.
+For example, other rights such as publicity, privacy, or moral rights may limit how you use the material.
+
+==============================================================================
+
 csstype@3.2.3
 Licencia: MIT
 Código fuente: https://github.com/frenic/csstype
@@ -6263,7 +6330,7 @@ limitations under the License.
 
 ==============================================================================
 
-dompurify@3.4.17
+dompurify@3.5.1
 Licencia: (MPL-2.0 OR Apache-2.0)
 Código fuente: git://github.com/cure53/DOMPurify
 

@@ -1,11 +1,12 @@
-Yuva
-Copyright 2026 GeomatiX
+YuvaX
+Copyright 2026 GeomatiX. Todos los derechos reservados.
 
-Este producto se distribuye con la licencia Apache 2.0 (archivo LICENSE).
+Desde la versión 0.7.4, YuvaX se distribuye gratis con su propia licencia de uso (archivo LICENSE).
+Las versiones 0.7.0 a 0.7.3 se publicaron con la licencia Apache 2.0 y siguen con ella.
 
 Incluye software de terceros con sus propias licencias. Los textos completos están en
-AVISOS-DE-TERCEROS.txt (en la app: app/public/AVISOS-DE-TERCEROS.txt; en el programa
-instalado: carpeta «resources»).
+AVISOS-DE-TERCEROS.txt (en el programa instalado: carpeta «resources»; en la página de
+descargas: https://github.com/GeomatiX7/YuvaX).
 
-«Yuva» y su logo son marcas de GeomatiX y no están cubiertos por la licencia Apache 2.0
-(ver MARCA.md). Los nombres de otros productos que se mencionan son marcas de sus dueños.
+«YuvaX» y su logo son marcas de GeomatiX (ver MARCA.md). Los nombres de otros productos que se
+mencionan son marcas de sus dueños.

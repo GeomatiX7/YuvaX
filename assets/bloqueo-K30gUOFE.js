@@ -1,0 +1,1 @@
+export{t as activarBloqueo,n as bloquearAhora,r as cambiarAlCerrar,i as cambiarMinutos,a as comprobarBloqueoGuardado,o as desbloquear,s as iniciarBloqueo,c as quitarBloqueo,l as reintentarComprobacion,u as segundosDeEspera,d as usarBloqueo}from"./bloqueo-B_OzNQcy.js";

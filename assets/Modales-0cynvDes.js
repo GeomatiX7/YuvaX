@@ -1,0 +1,1 @@
+export{t as ATAJOS,n as Archivo,r as Atajos,i as Importar,a as Mover,o as Papelera,s as Plantillas,c as teclasDe}from"./Modales-CmbyTis6.js";

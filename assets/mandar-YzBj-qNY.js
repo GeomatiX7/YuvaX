@@ -1,0 +1,1 @@
+export{t as copiarParaMandar}from"./mandar-DdSWQHRa.js";

@@ -1,0 +1,1 @@
+export{t as default}from"./shellscript-EGkqi2DJ.js";

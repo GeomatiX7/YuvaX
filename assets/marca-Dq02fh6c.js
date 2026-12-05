@@ -1,0 +1,1 @@
+import{u as e}from"./i18n-DzdJ-CgR.js";var t={nombre:`YuvaX`,autor:`GeomatiX`,lema:e(`Notas, documentos, tareas y bases de datos, sin internet`),logo:`/YuvaX/logo.svg`,version:`0.7.4`};export{t};

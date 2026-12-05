@@ -1,0 +1,1 @@
+import{h as e}from"./estado-CiZxs5zU.js";import{_ as t}from"./espacios-fWuIBfwT.js";var n=new Map,r=null;function i(e,t){n.set(e,t)}function a(){return r?n.get(r)??null:null}function o(n,i){r=i?.id??null,i?.abrirEn===`completa`?(e({vistazo:null}),t(n)):e({vistazo:n,vistazoCentro:i?.abrirEn===`centro`})}export{a as n,i as r,o as t};

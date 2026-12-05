@@ -1,0 +1,1 @@
+export{r as bloquesParaAbrir}from"./VistaBD-CmYSr5WX.js";
